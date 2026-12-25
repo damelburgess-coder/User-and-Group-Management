@@ -324,6 +324,6 @@ Add screenshots to the GitHub repository demonstrating:
 
 ---
 
-**Lab Status:** Completed / In Progress
+**Lab Status:** Completed 
 
 **Key Takeaway:** This lab demonstrates how administrators can automate user provisioning, manage group membership, assign directory roles, and control account access using Microsoft Entra ID and Microsoft Graph PowerShell.
